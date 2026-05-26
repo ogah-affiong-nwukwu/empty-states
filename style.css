@@ -1,0 +1,256 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+.empty-state{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: #12192b;
+    padding: 3rem 10rem;
+}
+
+.top-empty-state{
+    width: 60%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 2rem;
+}
+
+.group-icon{
+    width: 100%;
+    height: auto;
+}
+
+.group-icon span{
+    font-size: 2.5rem;
+    color: grey;
+}
+
+.team-text{
+    width: 100%;
+    height: auto;
+}
+
+.team-text h3{
+    color: white;
+    font-size: 1-5rem;
+    margin-bottom: 1rem;
+}
+
+.team-writeup{
+    width: 100%;
+    height: auto;
+}
+
+.team-writeup p{
+    font-size: 1rem;
+    color: grey;
+    line-height: 1rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+.bottom-form{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.email-input{
+    width: 100%;
+    min-width: 0;
+    max-width: 600px;
+    height: auto;
+    flex: 1;
+}
+
+.email-input input{
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    background-color: rgba(255, 255, 255, 0.05);
+    outline: none;
+    padding: 0.8rem;
+    width: 100%;
+}
+
+.invite{
+    height: auto;
+}
+
+.invite button{
+    background-color: rgba(99, 102, 241, 1);
+    color: white;
+    border-radius: 0.5rem;
+    border: none;
+    font-size: 1rem;
+    padding: 0.8rem 1.5rem;
+    font-weight: 500;
+    cursor: pointer;
+    outline: none;
+}
+
+.bottom-empty-state{
+    width: 60%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.bottom-text{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    padding-bottom: 1rem;
+}
+
+.bottom-text p{
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.5);
+    line-height: 1rem;
+    font-weight: 300;
+}
+
+.avatar-group-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+}
+
+.divider{
+    width: 100%;
+    height: 1px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin: 1rem 0;
+}
+
+.avatar-invite-group{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+} 
+
+.avatar-group{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+    gap: 0.5rem;
+}
+
+.avatar{
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+}
+
+.avatar img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+.avatar-text{
+    font-size: 0.9rem;
+    color: white;
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    flex: 1;
+}
+
+.avatar-text p{
+    padding: 0.2rem 0;
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.5);
+    font-weight: 500;
+    line-height: 1rem;
+}
+
+.avatar-text h3{
+    padding: 0.2rem 0;
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 500;
+    line-height: 1rem;
+}
+
+.invite-group{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: end;
+}
+
+.invite-icon{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: rgba(255, 255, 255, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.invite-icon:hover{
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+.invite-text{
+    font-size: 0.9rem;
+    color: white;
+    width: fit-content;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.invite-text h3{
+    padding: 0.2rem 0;
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 1);
+    font-weight: 600;
+    line-height: 1rem;
+}
